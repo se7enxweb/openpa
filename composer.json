@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/openpa",
-    "description": "OpenPA: the OpenContent toolkit for Italian public administration websites on Exponential (sito istituzionale, Amministrazione Trasparente, organigramma, Apps section, SEO, automatic state and section changes).",
+    "description": "OpenPA: the OpenContent toolkit for Italian public administration websites on Exponential (sito istituzionale, Amministrazione Trasparente, organigramma, Apps section, SEO, automatic state and section changes). Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
     "type": "exponential-extension",
     "keywords": ["exponential", "exponential-extension", "ezpublish-legacy", "openpa", "opencontent", "public administration", "pubblica amministrazione", "amministrazione trasparente"],
     "homepage": "https://github.com/se7enxweb/openpa",
@@ -27,6 +27,7 @@
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "installer-name": "openpa",
         "exponential-extension-name": "openpa",
         "ezpublish-legacy-extension-name": "openpa"

@@ -345,3 +345,5 @@ Installazione: `composer require se7enxweb/openpa` oppure copia in `extension/op
 
 Titolare della licenza e responsabile tecnico: Opencontent SCARL, https://www.opencontent.it/. Licenza GNU
 General Public License v2.0.
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.
